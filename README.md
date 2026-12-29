@@ -1,0 +1,26 @@
+# Shaik Ghouse Peer
+
+Final-year Computer Science engineer (AI & ML) at Saveetha Institute of Medical and Technical Sciences, Chennai. I build full-stack, mobile and machine-learning applications, and I currently work as an AI Automation Engineer at a publishing startup.
+
+Looking for Software Engineering and AI Developer roles (2026 graduate).
+
+[LinkedIn](https://linkedin.com/in/skghousepeer)
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Multi-Agent AI Marketing Platform](https://github.com/SkGhouse/ai-marketing-agents-showcase) | 22 LLM agents on scheduled cloud jobs, with a dashboard where people approve everything before it goes out. Git is the datastore. Public showcase with synthetic data. | Next.js, React, Python, GitHub API, Claude Code |
+| [TalentPulse](https://github.com/SkGhouse/Talent-pulse---ai-recruitment-platform) | AI recruitment platform: resume parsing, job matching with XGBoost and sentence embeddings, and adaptive practice interviews. | Python, FastAPI, JavaScript, Docker |
+| SehatSethu ([Android app](https://github.com/SkGhouse/SehatSethu-HealthCare-Within-Reach-FRONTEND-), [backend](https://github.com/SkGhouse/-SehatSethu-HealthCare-Within-Reach-Backend)) | Rural telemedicine platform for patients, doctors and pharmacies: appointment booking and digital health records. | Kotlin, Android, PHP, MySQL, REST APIs |
+
+## Skills
+
+- **Languages:** Python, Java, Kotlin, JavaScript, SQL, PHP
+- **Web and backend:** Next.js, React, Node.js, FastAPI, REST APIs, MySQL
+- **AI / ML:** PyTorch, TensorFlow, OpenCV, scikit-learn, spaCy, LLM agents
+- **Cloud and tools:** Google Cloud Platform, Vercel, Docker, Git, CI/CD
+
+## Certifications
+
+Google Cloud Engineering · Oracle Certified Professional, Generative AI · TATA Data Visualization
