@@ -12,6 +12,7 @@ Looking for Software Engineering and AI Developer roles (2026 graduate).
 |---|---|---|
 | [Multi-Agent AI Marketing Platform](https://github.com/SkGhouse/ai-marketing-agents-showcase) | 22 LLM agents on scheduled cloud jobs, with a dashboard where people approve everything before it goes out. Git is the datastore. Public showcase with synthetic data. | Next.js, React, Python, GitHub API, Claude Code |
 | [TalentPulse](https://github.com/SkGhouse/Talent-pulse---ai-recruitment-platform) | AI recruitment platform: resume parsing, job matching with XGBoost and sentence embeddings, and adaptive practice interviews. | Python, FastAPI, JavaScript, Docker |
+| [Pill Detection System](https://github.com/SkGhouse/pill-detection-system) | Pill detection and counting with a fine-tuned YOLO11n: synthetic dataset generator, Colab training, ONNX export and a Gradio demo. Trained and tested on synthetic images. | Python, PyTorch, YOLO11, ONNX Runtime |
 | SehatSethu ([Android app](https://github.com/SkGhouse/SehatSethu-HealthCare-Within-Reach-FRONTEND-), [backend](https://github.com/SkGhouse/-SehatSethu-HealthCare-Within-Reach-Backend)) | Rural telemedicine platform for patients, doctors and pharmacies: appointment booking and digital health records. | Kotlin, Android, PHP, MySQL, REST APIs |
 
 ## Skills
