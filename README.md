@@ -4,7 +4,7 @@ Final-year Computer Science engineer (AI & ML) at Saveetha Institute of Medical 
 
 Looking for Software Engineering and AI Developer roles (2026 graduate).
 
-[LinkedIn](https://linkedin.com/in/skghousepeer)
+[LinkedIn](https://linkedin.com/in/skghousepeer) · [gousebasha199189@gmail.com](mailto:gousebasha199189@gmail.com)
 
 ## Projects
 
