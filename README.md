@@ -1,6 +1,6 @@
 # Shaik Ghouse Peer
 
-Final-year Computer Science engineer (AI & ML) at Saveetha Institute of Medical and Technical Sciences, Chennai. I build full-stack, mobile and machine-learning applications, and I currently work as an AI Automation Engineer at a publishing startup.
+Computer Science graduate (B.E., AI & ML, 2026) from Saveetha Institute of Medical and Technical Sciences, Chennai. I build full-stack, mobile and machine-learning applications, and I currently work as an AI Automation Engineer at a publishing startup.
 
 Looking for Software Engineering and AI Developer roles (2026 graduate).
 
