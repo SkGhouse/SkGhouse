@@ -25,4 +25,4 @@ Looking for Software Engineering and AI Developer roles (2026 graduate).
 
 ## Certifications
 
-Google Cloud Engineering · Oracle Certified Professional, Generative AI · TATA Data Visualization
+Oracle Generative AI Certified Professional · Oracle APEX Cloud Developer Certified Professional · OCI Foundations Associate · Tata Data Visualisation (Forage)
